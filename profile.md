@@ -18,4 +18,12 @@ B.Tech Computer Science
 
 ## Goals
 - Become a strong software engineer
-- Contribute to open source projects
+- Contribute to open source projects 
+
+## Projects
+- Beginner GitHub projects
+- Practice coding assignments
+
+## Strengths
+- Consistent learner
+- Curious mindset
